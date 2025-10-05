@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ConvertidorApp</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_conversor">Conversor de Temperatura</string>
+</resources>
